@@ -9,3 +9,11 @@
   Cross-Origin-Opener-Policy: same-origin
   Cross-Origin-Resource-Policy: same-site
   Access-Control-Allow-Origin: https://occ-computer-e-tecnologia.pages.dev
+
+/robots.txt
+  ! Content-Type
+  Content-Type: text/plain; charset=utf-8
+
+/sitemap.xml
+  ! Content-Type
+  Content-Type: application/xml; charset=utf-8
